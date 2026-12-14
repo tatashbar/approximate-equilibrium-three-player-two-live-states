@@ -2,6 +2,8 @@
 
 Tohid Atashbar. Version v1.3, 13 December 2026. Not yet peer reviewed.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25175665 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25175666 .
+
 ## What this is
 
 A text in the theory of stochastic games (`paper/binary_three_player_two_live.pdf`, with its LaTeX source
