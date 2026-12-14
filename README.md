@@ -2,6 +2,31 @@
 
 Tohid Atashbar. Version v1.3, 13 December 2026. Not yet peer reviewed.
 
+**Revised version.** Version 1.3 is revised in a separate paper, *How Long Does Approximate
+Equilibrium Take? Polynomial Horizons and Sharp Memory Separations in Recursive Stochastic Games*
+(https://doi.org/10.5281/zenodo.25183884; text and programs at
+https://github.com/tatashbar/polynomial-horizons-memory-separations-recursive-games). The text and
+programs of version 1.3 remain here unchanged. Neither version has yet been peer reviewed.
+
+**What is revised.** The revised paper moves from existence to two quantities: how long the horizon
+must be and how much memory an approximate equilibrium needs. For the class of version 1.3 it bounds
+the horizon and the number of modes of a finite public controller by a polynomial in 1/epsilon and
+1/kappa, where epsilon is the tolerance and kappa the least positive transition probability; the
+constants and the exponent are not computed. In one fixed deterministic game of the class, the least
+horizon is of order epsilon^-3 for unrestricted play, attained with one bit that records actual
+action history, and of order epsilon^-4 for fresh draws that depend only on the date and the state.
+A family of games with k live states, outside the class when k is at least 3, gives the exponents
+k+1 and 2^k. These orders are proved for the constructed games only. The paper also relates the
+results to earlier work.
+
+**Why.** The existence theorem of version 1.3 (Theorem 1) is contained in a broader theorem. On 12
+December 2026, before version 1.3 appeared, Yannik Ole Schiffner made public a Lean 4 formalization
+of a proof that every finite stochastic game with public states and realized actions has a uniform
+equilibrium payoff from every initial state (doi:10.5281/zenodo.25130585). The existence statement
+does not bound the horizon or the memory; the revised paper studies these two quantities in the
+two-live-state class. The proof of version 1.3 was developed independently; this is not a claim of
+earlier release.
+
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25175665 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25175666 .
 
 ## What this is
