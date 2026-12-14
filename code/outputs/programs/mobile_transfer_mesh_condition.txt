@@ -1,0 +1,46 @@
+instance: w_R = 0.083333, p_A = 0.2500, p_B = 0.2000, upsilon_K = 0.166667, cbar = 0.500, W-hat = [0.5        0.58333333 0.5       ]
+gain = best value of a unilateral deviation at the first trial minus W-hat (uncut program, floating point);
+'A' = the carrier of v without the score test, 'A+test' = with it; s_max = largest reset attempt; n_reset = reset dates;
+'(DR.7) part' = vartheta + 2 C_tr p + Pbar (p + max(mesh, s_max) + p_c), the first terms of (DR.7)
+
+(1) mesh condition, vartheta = 0.05; p decreasing, then mesh = p_c = p/4 (windows and reset attempts <= mesh):
+       p      mesh    s_max   n_reset |    gain A    A+test    gain B    gain K | (DR.7) part
+  0.0200  0.005000  0.00500      1557 |   0.15000   0.04019   0.00191   0.00200 |    1.08000
+  0.0100  0.002500  0.00250      7112 |   0.15000   0.04224   0.00095   0.00100 |    0.56500
+  0.0050  0.001250  0.00125     30222 |   0.15000   0.04192   0.00048   0.00050 |    0.30750
+  0.0025  0.000625  0.00062    124442 |   0.15000   0.04244   0.00024   0.00025 |    0.17875
+
+(2) mesh condition, p = 0.01, vartheta = 0.05; mesh = p_c decreasing:
+       p      mesh    s_max   n_reset |    gain A    A+test    gain B    gain K | (DR.7) part
+  0.0100  0.010000  0.00999      1772 |   0.15000   0.04393   0.00382   0.00400 |    0.58000
+  0.0100  0.002500  0.00250      7112 |   0.15000   0.04224   0.00095   0.00100 |    0.56500
+  0.0100  0.001000  0.00100     17792 |   0.15000   0.04209   0.00038   0.00040 |    0.56200
+  0.0100  0.000400  0.00040     44492 |   0.15000   0.04208   0.00015   0.00016 |    0.56080
+check: (1) every reset attempt is at most the mesh: OK
+check: (1) gains of B and K are at most Pbar * mesh: OK
+check: (1) gains of B and K fall with the mesh: OK
+check: (1) gain of A with the test is below vartheta: OK
+check: (2) every reset attempt is at most the mesh: OK
+check: (2) gains of B and K are at most Pbar * mesh: OK
+check: (2) gains of B and K fall with the mesh: OK
+check: (2) gain of A with the test is below vartheta: OK
+gain/mesh in (1) and (2): B ['0.382', '0.382', '0.382', '0.382', '0.382', '0.382', '0.382', '0.382'], K ['0.400', '0.400', '0.400', '0.400', '0.400', '0.400', '0.400', '0.400']
+
+(3) coarse reset of fixed length (K's attempts up to 0.9, outside the mesh condition); windows and p_c = p/4:
+       p      mesh    s_max   n_reset |    gain A    A+test    gain B    gain K | (DR.7) part
+  0.0200  0.005000  0.87640         5 |   0.40767   0.40211   0.36111   0.00200 |    1.95140
+  0.0100  0.002500  0.89447        11 |   0.41654   0.41133   0.36916   0.00100 |    1.45697
+  0.0050  0.001250  0.88112        24 |   0.40998   0.40429   0.36321   0.00050 |    1.18737
+  0.0025  0.000625  0.89528        48 |   0.41693   0.41147   0.36952   0.00025 |    1.07341
+check: (3) the reset attempts are not small (largest above 0.8): OK
+check: (3) gains of A (with and without the test) and of B stay above 0.3 for every p: OK
+
+(4) mesh condition, p = 0.005, mesh = p_c = p/4; vartheta decreasing:
+vartheta = 0.2000: gain A without the test 0.15000, A with the test 0.11049, B 0.00048, K 0.00050
+vartheta = 0.1000: gain A without the test 0.15000, A with the test 0.07304, B 0.00048, K 0.00050
+vartheta = 0.0500: gain A without the test 0.15000, A with the test 0.04192, B 0.00048, K 0.00050
+vartheta = 0.0250: gain A without the test 0.15000, A with the test 0.02272, B 0.00048, K 0.00050
+vartheta = 0.0125: gain A without the test 0.15000, A with the test 0.01100, B 0.00048, K 0.00050
+check: (4) gain of A with the test is below vartheta and falls with vartheta: OK
+check: (1), (2), (4) gain of A without the test is the same in every run (it does not fall): OK
+all checks passed

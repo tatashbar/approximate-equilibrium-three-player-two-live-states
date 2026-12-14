@@ -1,0 +1,67 @@
+##### coarse windows: varpi in (0.05, 0.01), K-windows of 40 dates, outsider windows of 30 dates, relay sprinkle 0.02, one date per centered window
+== segment (P.5), two material monos, varpi=0.05 ==
+ honest payoff from v: [2.75 2.   2.75]  target T: [2.75 2.   2.75]
+  player A: BR from v 2.758642, gain at root 8.64e-03, max gain over program states 3.39e-02
+  player K: BR from v 2.030000, gain at root 3.00e-02, max gain over program states 3.05e-02
+  player B: BR from v 2.758642, gain at root 8.64e-03, max gain over program states 3.39e-02
+== segment (P.5), two material monos, varpi=0.01 ==
+ honest payoff from v: [2.75 2.   2.75]  target T: [2.75 2.   2.75]
+  player A: BR from v 2.758642, gain at root 8.64e-03, max gain over program states 3.39e-02
+  player K: BR from v 2.006000, gain at root 6.00e-03, max gain over program states 6.02e-03
+  player B: BR from v 2.758642, gain at root 8.64e-03, max gain over program states 3.39e-02
+== weak interval 2(a) (A-window p=0.1765, then K relay) ==
+ honest payoff from v: [2.  2.  2.7]  target T: [2.  2.  2.7]
+  player A: BR from v 2.010000, gain at root 1.00e-02, max gain over program states 2.00e-02
+  player K: BR from v 2.006451, gain at root 6.45e-03, max gain over program states 6.45e-03
+  player B: BR from v 2.700000, gain at root 8.88e-16, max gain over program states 8.88e-16
+== weak interval 2(b) (K->B->A windows, K-window cross chance psi_K 0.6667) ==
+ honest payoff from v: [2.   2.   2.75]  target T: [2.   2.   2.75]
+  player A: BR from v 2.027092, gain at root 2.71e-02, max gain over program states 5.42e-02
+  player K: BR from v 2.009544, gain at root 9.54e-03, max gain over program states 9.54e-03
+  player B: BR from v 2.758642, gain at root 8.64e-03, max gain over program states 3.39e-02
+== centered combination (item 3), varpi=0.05 ==
+ honest payoff from v: [1.5 2.  2.5]  target T: [1.5 2.  2.5]
+  player A: BR from v 1.542373, gain at root 4.24e-02, max gain over program states 8.62e-02
+  player K: BR from v 2.033333, gain at root 3.33e-02, max gain over program states 3.39e-02
+  player B: BR from v 2.525575, gain at root 2.56e-02, max gain over program states 5.20e-02
+== centered combination (item 3), varpi=0.01 ==
+ honest payoff from v: [1.5 2.  2.5]  target T: [1.5 2.  2.5]
+  player A: BR from v 1.508361, gain at root 8.36e-03, max gain over program states 1.68e-02
+  player K: BR from v 2.006667, gain at root 6.67e-03, max gain over program states 6.69e-03
+  player B: BR from v 2.505022, gain at root 5.02e-03, max gain over program states 1.01e-02
+
+largest gains: {('P5', 0.05): 0.03386, ('P5', 0.01): 0.03386, 'weak1': 0.02, 'weak2': 0.05418, ('centered', 0.05): 0.08621, ('centered', 0.01): 0.01678}
+
+##### fine windows: varpi in (0.01, 0.002), K-windows of 400 dates, outsider windows of 300 dates, relay sprinkle 0.002, ten dates per centered window
+== segment (P.5), two material monos, varpi=0.01 ==
+ honest payoff from v: [2.75 2.   2.75]  target T: [2.75 2.   2.75]
+  player A: BR from v 2.751254, gain at root 1.25e-03, max gain over program states 5.03e-03
+  player K: BR from v 2.006000, gain at root 6.00e-03, max gain over program states 6.02e-03
+  player B: BR from v 2.751256, gain at root 1.26e-03, max gain over program states 5.04e-03
+== segment (P.5), two material monos, varpi=0.002 ==
+ honest payoff from v: [2.75 2.   2.75]  target T: [2.75 2.   2.75]
+  player A: BR from v 2.750859, gain at root 8.59e-04, max gain over program states 3.43e-03
+  player K: BR from v 2.001200, gain at root 1.20e-03, max gain over program states 1.20e-03
+  player B: BR from v 2.750859, gain at root 8.59e-04, max gain over program states 3.43e-03
+== weak interval 2(a) (A-window p=0.1765, then K relay) ==
+ honest payoff from v: [2.  2.  2.7]  target T: [2.  2.  2.7]
+  player A: BR from v 2.001000, gain at root 1.00e-03, max gain over program states 2.00e-03
+  player K: BR from v 2.000647, gain at root 6.47e-04, max gain over program states 6.47e-04
+  player B: BR from v 2.700000, gain at root -1.69e-14, max gain over program states -1.69e-14
+== weak interval 2(b) (K->B->A windows, K-window cross chance psi_K 0.6667) ==
+ honest payoff from v: [2.   2.   2.75]  target T: [2.   2.   2.75]
+  player A: BR from v 2.002743, gain at root 2.74e-03, max gain over program states 5.49e-03
+  player K: BR from v 2.000958, gain at root 9.58e-04, max gain over program states 9.58e-04
+  player B: BR from v 2.750859, gain at root 8.59e-04, max gain over program states 3.43e-03
+== centered combination (item 3), varpi=0.01 ==
+ honest payoff from v: [1.5 2.  2.5]  target T: [1.5 2.  2.5]
+  player A: BR from v 1.502343, gain at root 2.34e-03, max gain over program states 4.70e-03
+  player K: BR from v 2.003667, gain at root 3.67e-03, max gain over program states 3.68e-03
+  player B: BR from v 2.500838, gain at root 8.38e-04, max gain over program states 1.68e-03
+== centered combination (item 3), varpi=0.002 ==
+ honest payoff from v: [1.5 2.  2.5]  target T: [1.5 2.  2.5]
+  player A: BR from v 1.500467, gain at root 4.67e-04, max gain over program states 9.35e-04
+  player K: BR from v 2.000733, gain at root 7.33e-04, max gain over program states 7.34e-04
+  player B: BR from v 2.500167, gain at root 1.67e-04, max gain over program states 3.34e-04
+
+largest gains: {('P5', 0.01): 0.006018, ('P5', 0.002): 0.003428, 'weak1': 0.002, 'weak2': 0.005486, ('centered', 0.01): 0.004702, ('centered', 0.002): 0.0009347}

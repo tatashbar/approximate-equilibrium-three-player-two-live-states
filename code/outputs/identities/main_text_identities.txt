@@ -1,0 +1,9 @@
+native-valid parent: largest W-bar - (P + eta) over 20000 random cases = -1.748066284695815e-06
+native-valid parent bound: OK
+displacement identity: OK
+supported score after displacement equals b': OK
+T-average formula: OK
+discounted formula: OK
+frozen deficit identity: OK
+barrier shift identity: OK
+all checks passed

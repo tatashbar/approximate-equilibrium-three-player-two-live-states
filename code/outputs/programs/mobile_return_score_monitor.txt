@@ -1,0 +1,63 @@
+=== experiment 1: collision mark Mc = 3, coarse windows (outside the mesh condition of the lemma)
+focal A (tested carrier).  payoff after an alarm 1; payoff at the trial cap: named (1) / worst (U=3)
+p=1/25 varrho=0.5556 Gamma=0.00333 N_tr=116  honest TT=1.00000 A0=1.00000 | no test BR TT=1.28687 (gain 0.2869) A0=1.28687 (gain 0.2869)
+     vartheta=0.10 honest TT=1.00000 | BR TT gain (named at the cap) 0.28687, (worst at the cap) 0.28687 ; vartheta + Gamma = 0.1033
+     vartheta=0.05 honest TT=0.99999 | BR TT gain (named at the cap) 0.28688, (worst at the cap) 0.28688 ; vartheta + Gamma = 0.0533
+     vartheta=0.02 honest TT=0.99951 | BR TT gain (named at the cap) 0.28736, (worst at the cap) 0.28736 ; vartheta + Gamma = 0.0233
+p=1/50 varrho=0.2721 Gamma=0.00167 N_tr=231  honest TT=1.00000 A0=1.00000 | no test BR TT=1.72004 (gain 0.7200) A0=1.72004 (gain 0.7200)
+     vartheta=0.10 honest TT=1.00000 | BR TT gain (named at the cap) 0.72004, (worst at the cap) 0.72004 ; vartheta + Gamma = 0.1017
+     vartheta=0.05 honest TT=1.00000 | BR TT gain (named at the cap) 0.72004, (worst at the cap) 0.72004 ; vartheta + Gamma = 0.0517
+     vartheta=0.02 honest TT=0.99992 | BR TT gain (named at the cap) 0.72012, (worst at the cap) 0.72012 ; vartheta + Gamma = 0.0217
+p=1/100 varrho=0.1347 Gamma=0.00083 N_tr=461  honest TT=1.00000 A0=1.00000 | no test BR TT=2.09884 (gain 1.0988) A0=2.09884 (gain 1.0988)
+     vartheta=0.10 honest TT=1.00000 | BR TT gain (named at the cap) 1.09884, (worst at the cap) 1.09884 ; vartheta + Gamma = 0.1008
+     vartheta=0.05 honest TT=1.00000 | BR TT gain (named at the cap) 1.09884, (worst at the cap) 1.09884 ; vartheta + Gamma = 0.0508
+     vartheta=0.02 honest TT=0.99999 | BR TT gain (named at the cap) 1.09885, (worst at the cap) 1.09885 ; vartheta + Gamma = 0.0208
+p=1/200 varrho=0.0670 Gamma=0.00042 N_tr=922  honest TT=1.00000 A0=1.00000 | no test BR TT=2.42888 (gain 1.4289) A0=2.42888 (gain 1.4289)
+     vartheta=0.10 honest TT=1.00000 | BR TT gain (named at the cap) 1.42888, (worst at the cap) 1.42888 ; vartheta + Gamma = 0.1004
+     vartheta=0.05 honest TT=1.00000 | BR TT gain (named at the cap) 1.42888, (worst at the cap) 1.42888 ; vartheta + Gamma = 0.0504
+     vartheta=0.02 honest TT=1.00000 | BR TT gain (named at the cap) 1.42888, (worst at the cap) 1.42888 ; vartheta + Gamma = 0.0204
+p=1/400 varrho=0.0334 Gamma=0.00021 N_tr=1843  honest TT=1.00000 A0=1.00000 | no test BR TT=2.71748 (gain 1.7175) A0=2.71748 (gain 1.7175)
+     vartheta=0.10 honest TT=1.00000 | BR TT gain (named at the cap) 1.71748, (worst at the cap) 1.71748 ; vartheta + Gamma = 0.1002
+     vartheta=0.05 honest TT=1.00000 | BR TT gain (named at the cap) 1.71748, (worst at the cap) 1.71748 ; vartheta + Gamma = 0.0502
+     vartheta=0.02 honest TT=1.00000 | BR TT gain (named at the cap) 1.71748, (worst at the cap) 1.71748 ; vartheta + Gamma = 0.0202
+
+foreign focals K and B with the test on honest A (vartheta=0.05).
+When A is named, K and B stay quiet and A takes X at s: payoffs after an alarm of A = X = (1, 3/2, 1/2).
+p=1/25 focal K: honest TT=1.00022 (no test 1.00000) A0=1.12516 | BR gain TT named 0.14597 worst 1.36800 ; A0 named 0.10948
+p=1/25 focal B: honest TT=1.16639 (no test 1.16667) A0=0.99979 | BR gain TT named 0.30309 worst 0.30309 ; A0 named 0.22731
+p=1/50 focal K: honest TT=1.00001 (no test 1.00000) A0=1.12501 | BR gain TT named 0.11532 worst 1.12776 ; A0 named 0.08649
+p=1/50 focal B: honest TT=1.16665 (no test 1.16667) A0=0.99999 | BR gain TT named 0.64389 worst 0.64389 ; A0 named 0.48292
+p=1/100 focal K: honest TT=1.00000 (no test 1.00000) A0=1.12500 | BR gain TT named 0.10875 worst 0.67578 ; A0 named 0.08389
+p=1/100 focal B: honest TT=1.16667 (no test 1.16667) A0=1.00000 | BR gain TT named 0.96595 worst 0.96595 ; A0 named 0.72447
+p=1/200 focal K: honest TT=1.00000 (no test 1.00000) A0=1.12500 | BR gain TT named 0.10852 worst 0.22984 ; A0 named 0.08389
+p=1/200 focal B: honest TT=1.16667 (no test 1.16667) A0=1.00000 | BR gain TT named 1.27815 worst 1.27815 ; A0 named 0.95861
+
+=== experiment 2: no collision premium (Mc = 1/100), coarse windows
+p=1/25 N_tr=116 focal A: no test gain TT 0.04998 A0 0.04998 | vartheta=0.10 gain 0.04355 (worst at the cap 0.04364), honest loss 0.00000 | vartheta=0.05 gain 0.03185 (worst at the cap 0.03188), honest loss 0.00001 | vartheta=0.02 gain 0.01671 (worst at the cap 0.01672), honest loss 0.00049
+        focal K vartheta=0.05: honest TT 1.00022 A0 1.12516; BR gain TT named 0.05863 worst 1.36800; A0 named 0.04397
+        focal B vartheta=0.05: honest TT 1.16639 A0 0.99979; BR gain TT named 0.00027 worst 0.00028; A0 named 0.00021
+p=1/50 N_tr=231 focal A: no test gain TT 0.04998 A0 0.04998 | vartheta=0.10 gain 0.04339 (worst at the cap 0.04357), honest loss 0.00000 | vartheta=0.05 gain 0.03171 (worst at the cap 0.03178), honest loss 0.00000 | vartheta=0.02 gain 0.01642 (worst at the cap 0.01645), honest loss 0.00008
+        focal K vartheta=0.05: honest TT 1.00001 A0 1.12501; BR gain TT named 0.01421 worst 1.12776; A0 named 0.01065
+        focal B vartheta=0.05: honest TT 1.16665 A0 0.99999; BR gain TT named 0.00002 worst 0.00005; A0 named 0.00001
+p=1/100 N_tr=461 focal A: no test gain TT 0.04998 A0 0.04998 | vartheta=0.10 gain 0.04331 (worst at the cap 0.04355), honest loss 0.00000 | vartheta=0.05 gain 0.03166 (worst at the cap 0.03180), honest loss 0.00000 | vartheta=0.02 gain 0.01641 (worst at the cap 0.01649), honest loss 0.00001
+        focal K vartheta=0.05: honest TT 1.00000 A0 1.12500; BR gain TT named 0.00096 worst 0.67578; A0 named 0.00072
+        focal B vartheta=0.05: honest TT 1.16667 A0 1.00000; BR gain TT named 0.00000 worst 0.00005; A0 named 0.00000
+p=1/200 N_tr=922 focal A: no test gain TT 0.04998 A0 0.04998 | vartheta=0.10 gain 0.04327 (worst at the cap 0.04354), honest loss 0.00000 | vartheta=0.05 gain 0.03163 (worst at the cap 0.03182), honest loss 0.00000 | vartheta=0.02 gain 0.01644 (worst at the cap 0.01658), honest loss 0.00000
+        focal K vartheta=0.05: honest TT 1.00000 A0 1.12500; BR gain TT named 0.00001 worst 0.22984; A0 named 0.00000
+        focal B vartheta=0.05: honest TT 1.16667 A0 1.00000; BR gain TT named 0.00000 worst 0.00005; A0 named 0.00000
+
+=== experiment 3: collision mark Mc = 3, p = 1/50, windows and reset refined so that every per-date probability is <= mu (the mesh)
+mu=0.040 (pmax 0.0400, nA=8 nB=6 nR=66):  A gain TT 0.0674 A0 0.0800;  K gain TT 0.0906 A0 0.0679;  B gain TT 0.0626 A0 0.0707;  2*Mc*pmax = 0.2400
+mu=0.020 (pmax 0.0200, nA=15 nB=12 nR=131):  A gain TT 0.0435 A0 0.0435;  K gain TT 0.0560 A0 0.0420;  B gain TT 0.0317 A0 0.0380;  2*Mc*pmax = 0.1200
+mu=0.010 (pmax 0.0100, nA=29 nB=23 nR=261):  A gain TT 0.0369 A0 0.0369;  K gain TT 0.0392 A0 0.0294;  B gain TT 0.0165 A0 0.0198;  2*Mc*pmax = 0.0600
+mu=0.005 (pmax 0.0050, nA=58 nB=45 nR=521):  A gain TT 0.0341 A0 0.0341;  K gain TT 0.0302 A0 0.0227;  B gain TT 0.0083 A0 0.0099;  2*Mc*pmax = 0.0300
+
+=== experiment 4: foreign focal K and the score alarm of honest A (Mc = 1/100), coarse windows
+p=1/25 vartheta=0.05: K gain with the test 0.05863, without the test 0.00000; p log(1/zeta)/vartheta^2 = 73.6827
+p=1/25 vartheta=0.02: K gain with the test 0.21646, without the test 0.00000; p log(1/zeta)/vartheta^2 = 460.5170
+p=1/50 vartheta=0.05: K gain with the test 0.01421, without the test 0.00000; p log(1/zeta)/vartheta^2 = 36.8414
+p=1/50 vartheta=0.02: K gain with the test 0.14897, without the test 0.00000; p log(1/zeta)/vartheta^2 = 230.2585
+p=1/100 vartheta=0.05: K gain with the test 0.00096, without the test 0.00000; p log(1/zeta)/vartheta^2 = 18.4207
+p=1/100 vartheta=0.02: K gain with the test 0.06785, without the test 0.00000; p log(1/zeta)/vartheta^2 = 115.1293
+p=1/200 vartheta=0.05: K gain with the test 0.00001, without the test 0.00000; p log(1/zeta)/vartheta^2 = 9.2103
+p=1/200 vartheta=0.02: K gain with the test 0.01383, without the test 0.00000; p log(1/zeta)/vartheta^2 = 57.5646

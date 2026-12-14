@@ -1,0 +1,94 @@
+{
+  "title": "Approximate Nash Equilibrium Without Observable Mixing: An Existence Theorem for Binary Three-Player Games with Two Live States",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-13",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>We establish uniform approximate Nash equilibrium for every three-player recursive stochastic game with two live states, exactly two actual actions at each live state, and nonnegative terminal payoffs. Transition kernels are arbitrary. Players observe the realized moves and the state, not the distributions from which moves were drawn. The result uses neither a public correlating device nor observed mixing. The proof reduces a hypothetical positive regret gap to a common continuation-price minimum. At that minimum, a simultaneous-game index argument isolates a full connected dry component at each state. A dry square supports a genuine return procedure; the remaining components are edges or vertices. For those components, a comparison game has approximate equilibria of a controlled physical form. Under the gap hypothesis these equilibria would have to end at auxiliary marks, but their first-date incentives would then produce a second dry component at the same minimum. A finite-depth reduction treats arbitrary mixed absorption kernels without enlarging the live state space of the comparison games.</p><p>The proof is written out in full in the text; most of its length is the proof, in the appendices, of one lemma on thin comparison games. Besides standard fixed-point and martingale tools, it uses three published results as stated in the literature: the existence of approximate equilibria in three-player absorbing games (Solan, 1999), the index theory of components of Nash equilibria (Gul, Pearce and Stacchetti, 1993; Ritzberger, 1994; Govindan and Wilson, 1997), and the minimax theorem together with Kuhn's theorem. The proof has been read in full twice in the way described below, but by no one outside this work; until it has been, the theorem should be read as a result with a complete written proof that awaits outside verification. No part of the proof depends on a computation.</p><p>The Python programs and their saved outputs are at https://github.com/tatashbar/approximate-equilibrium-three-player-two-live-states, in the folder code/, whose README gives the command, run time and requirements of each program. They recompute displayed identities of the text in exact arithmetic, test the layer reduction on random games, and build some of the strategy profiles of the appendices on small explicit games and compute the best unilateral deviations against them. These tests are made on chosen instances; they are consistent with the bounds of the lemmas and do not prove them.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.2 (OpenAI) and Claude Fable 5.2 (Anthropic), inside his own AI modeling tool, Economic Modeling Studio (&quot;The Studio&quot;), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the theorem, the strategy of its proof, the constructions of the appendices and the first version of the text and programs were obtained with Astra 6.2. Claude Fable 5.2 carried out separate checks of the proofs, reran and extended the programs and made the corrections that came out of the checks: definitions before first use; proofs written out in full where the first version gave them in outline; one statement of the lemma on thin comparison games and one notation for its proof; conditions and error terms that the checks found missing; and corrected and added citations. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments in separate readings and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: text and saved outputs CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "stochastic games",
+    "recursive games",
+    "uniform equilibrium",
+    "approximate Nash equilibrium",
+    "three-player games",
+    "absorbing games",
+    "undiscounted payoffs",
+    "game theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1287/moor.24.3.669",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02810662",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02810663",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02810664",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01263273",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1073/pnas.1513508112",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.18.3.548",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01247316",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1006/game.1997.0516",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4204/EPTCS.305.6",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2512.04306",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.15000",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.07184",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "v1.3"
+}

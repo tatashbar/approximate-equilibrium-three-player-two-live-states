@@ -1,0 +1,6 @@
+centered portfolio, 200 random instances (Bellman equation, |value - G| <= 2 varpi Pbar): OK
+Leaf PARTIAL item 1: value of the return mode equals Q: True
+prefix identity: True
+mobile transfer score: (1-p) c varrho = c*p*(1 - upsilon_K)/(cbar*upsilon_K)  <= p c/(cbar upsilon_K)
+window bounds: OK
+ALL PASS

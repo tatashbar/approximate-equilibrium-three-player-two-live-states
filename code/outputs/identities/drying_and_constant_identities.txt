@@ -1,0 +1,27 @@
+OK   alg(a): w = k0 pK at the formula
+OK   alg(a): k0 - w closed form
+OK   alg(b) W_A coord A
+OK   alg(b) W_B coord A
+OK   alg(b) W_K coord A
+OK   alg(b) W_A coord K
+OK   alg(b) W_B coord K
+OK   alg(b) W_K coord K
+OK   alg(b) W_A coord B
+OK   alg(b) W_B coord B
+OK   alg(b) W_K coord B
+OK   alg(f): F_w(D) = 0 at formula w
+OK   alg(f): a0 g0 F_w(R) = (wR - w)(a0 g0 + cR(f0+a0))
+OK   alg(c): total D-hit probability with restart = p_K
+OK   mobile transfer: reset identity (DR.8)
+OK   score Gamma of the mobile transfer: mean zero under y (calc-tick (ii))
+OK   score Gamma of the mobile transfer: one-trial change of the carrier = Gamma(l)
+OK   (CONST.3)
+(CONST.2): solving T_K = al D_K + (1-al)((1-lam)T_K + lam D_K) for D_K gives [T_K]
+OK   (DC.3) with mu+z=1
+OK   Leaf DRYING, A-ledger (DR.4): mu_B(Y_A-a) = z al c0
+OK   Leaf DRYING, B-ledger (DR.4): mu_A(b-X_B) = z[al k0 + (1-al) lam w]
+OK   alg(e)
+OK   weak-cover prefix: b + w = P (b - b0) + (1-P) T_B
+e_v/alpha * beta/(d + beta L_v) = beta*e_v/(beta*e_v + d)
+OK   e_v/alpha <= (d + beta L_v)/beta: 1 - ratio = d/(d + beta e_v) > 0
+all OK

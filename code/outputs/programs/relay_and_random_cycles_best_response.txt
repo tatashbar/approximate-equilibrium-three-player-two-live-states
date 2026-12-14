@@ -1,0 +1,4 @@
+relay program, K cross prob 1/10: honest from s ['3', '1', '1'], from t ['3', '1', '1']; largest gains (A,B,K) with Bellman-exact flag [('0', True), ('0', True), ('0', True)]
+relay program, K cross prob 1: honest from s ['3', '1', '1'], from t ['3', '1', '1']; largest gains (A,B,K) with Bellman-exact flag [('0', True), ('0', True), ('0', True)]
+random strict cycles: 40 instances, honest values = phase quotes exactly in all; max over instances of (best-response gain)/(mesh*Mc) = 0.7500
+instances with collision marks below every floor all had zero gain: True

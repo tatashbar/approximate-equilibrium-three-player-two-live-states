@@ -1,0 +1,12 @@
+P.5 segment identity OK
+L<1 iff lam<1 (L-1 has sign of lam-1) OK
+weak interval 2(a): Q_B = p X_B + (1-p) T_B OK
+weak interval 2(b): W_A OK
+weak interval 2(b): W_B OK
+weak interval 2(b): W_K OK
+weak interval 2(b): K-window with cross chance psi_K pays W_K OK
+P.4 K-residual equals z[a0g0(al k0+(1-al)lam w) - al b0c0f0]/(b0 g0) OK
+centered endpoint combination is zero OK
+item 1 window chances: unconditional hits varpi*theta_j OK
+carrier loss order: d*delta/s0 with delta=d^3, s0=d^(2/3) is d**(10/3)
+ALL OK

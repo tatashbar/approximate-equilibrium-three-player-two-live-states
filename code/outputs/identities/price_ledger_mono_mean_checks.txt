@@ -1,0 +1,8 @@
+X price b0*(t - 1) ; Y price b0*f0*t*(t - 1)/a0 ; D price -(-a0*g0*k0 + b0*c0*f0*t**2)/(a0*g0)
+price functional values: OK
+copy-loss rearrangement: OK
+renormalization (i): OK
+renormalization (ii), (DC.3): OK
+mono decomposition: largest of |E|/(Pbar p_max) and (1-sum pi)/p_max = 1.0615137264687946 (lemma: <= 4)
+mono decomposition bound: OK
+ALL PASS

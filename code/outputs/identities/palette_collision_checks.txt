@@ -1,0 +1,9 @@
+w = k0 pK: True
+W_A = pA X + (1-pA) W_K: True
+W_B = pB Y + (1-pB) W_A: True
+W_K = pK D + (1-pK) W_B: True
+instance with gain 2: (w, pA, pB, pK) = [1/4, 1/5, 1/6, 1/4]
+favored coordinate of the pending value at chi = pA equals 0: True
+centered period: value at the period start equals the mean M: True
+collision bounds hold on 1000 random cases: True
+ALL PASS

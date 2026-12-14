@@ -1,0 +1,6 @@
+S_A - T_A - [alpha c0 + theta(S_A - a)] -> 0 (PASS)
+T_B - S_B - [alpha k0 + (1-alpha) lam omega w - theta(S_B - b)] -> 0 (PASS)
+muY g0 - [z(S_A - T_A) + (1-z)(S_A - a) + eps0 a - E_A] -> 0 (PASS)
+muX b0 - [z(T_B - S_B) - (1-z)(S_B - b) - eps0 b + E_B] -> 0 (PASS)
+muX a0 - muY f0 - [l + (S_K - D_K) - z(T_K - D_K) + eps0 D_K - E_K] -> 0 (PASS)
+ALL PASS

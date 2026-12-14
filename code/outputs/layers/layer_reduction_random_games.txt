@@ -1,0 +1,1 @@
+Layer reduction: 40 random games passed (i) and (ii); largest ratio regret/bound = 0.8092

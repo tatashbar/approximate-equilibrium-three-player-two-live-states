@@ -1,0 +1,34 @@
+PASS calc-phases(a): u_A closed form
+PASS calc-phases(a), alg(a): w* solves w = k0 p_K
+PASS calc-phases(a), alg(a): k0 - w* closed form
+PASS calc-phases(b), alg(b): W_A = pA X + (1-pA) W_K
+PASS calc-phases(b), alg(b): W_B = pB Y + (1-pB) W_A
+PASS calc-phases(b), alg(b): W_K = pK D + (1-pK) W_B at w*
+PASS calc-phases(c): hit probability rho_K = psi alpha + psi (1-alpha) rho_K
+PASS calc-phases(c): inverse psi = rho_K/[alpha+(1-alpha)rho_K]
+PASS calc-phases(c), alg(c): restart identity for W_K
+PASS calc-phases(d), alg(c): weak-cover prefix probability
+PASS calc-phases(e): c0=g0=0, W_A
+PASS calc-phases(e): c0=g0=0, W_K
+PASS calc-phases(e): c0=g0=0, W_B
+PASS calc-phases(f), alg(d): B-residual = z[a0g0(al k0+(1-al)lam w) - al b0c0f0]/(a0g0)
+   calc-phases(f) factor: (a0*alpha*c0 - a0*alpha*g0*lam + a0*alpha*g0 + a0*g0*lam + alpha*c0*f0)/(a0*c0 + a0*g0 + c0*f0)
+PASS calc-phases(f), alg(d): factor = al + (1-al) lam a0g0/den
+PASS calc-phases(g), alg(e): Q = S + [lam/(al+(1-al)lam)](T-S)
+PASS calc-phases(g): T = (1-theta)S + theta D
+PASS calc-phases(h): X prefix reproduces Q_B
+PASS calc-Fw(a), alg(f): F_w(D) = 0 at w*
+PASS calc-Fw(b), alg(f): a0g0 F_w(R) = (w_R - w)(a0g0+c_R(f0+a0))
+   calc-Fw(c): F_w(mark with P_B=b+v, P_A=a-h): (-PAlt*(b0*f0 + w*(a0 + f0)) + a0*g0*(v - w))/(a0*g0) (h=PAlt>0 => <= v-w)
+PASS calc-tick(i): W_t - W_x = alpha_R (R - W_x)
+PASS calc-tick(ii): Gamma centered under y
+PASS calc-renorm(iii): T = al D + (1-al) S - J^-_v + J^+_v at {SS: 3, QQ: 1}
+PASS calc-renorm(iii): T = al D + (1-al) S - J^-_v + J^+_v at {SS: 1, QQ: 3}
+PASS calc-renorm(iii): invariant-law identity
+PASS calc-renorm(iii): pi_u z = pi_v (1-alpha)
+PASS calc-renorm(i): renormalized ledger
+PASS alg(h): invariant identity (two states, with the losses l_0 and l_K)
+PASS copy-sign(iv): gamma p_K/B_c = z gamma/(beta kappa) when c_u = kappa p_K
+PASS calc-onemark(a): mu(R_K-T_K) = l + mu gamma/(beta kappa)
+
+ALL PASS

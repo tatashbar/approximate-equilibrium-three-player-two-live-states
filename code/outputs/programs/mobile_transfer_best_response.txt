@@ -1,0 +1,42 @@
+=== variant base
+w_R = 9/34 0.2647058823529412  p_A,p_B,upsilon_K = 0.34615384615384615 0.4090909090909091 0.35294117647058826  varrho = 0.5432098765432098
+largest per-date pulse or cross attempt probability pmax = 0.2458 (launch 0.2000)
+honest value at receiver root: (2, 2, 77/34)  expected G + w_R e_B = (Fraction(2, 1), Fraction(2, 1), Fraction(77, 34))
+all honest pending quotes >= G: OK
+W_A at A-window start: (2, 61/26, 2)  expected (Fraction(2, 1), Fraction(61, 26), Fraction(2, 1))
+W_B at B-window start: (53/22, 2, 2)  expected (Fraction(53, 22), Fraction(2, 1), Fraction(2, 1))
+focal K: best response at root 2.000000000000 vs honest 2.000000000000; max gain over all modes 0.000e+00
+focal A: best response at root 2.083870967742 vs honest 2.000000000000; max gain over all modes 2.000e-01
+focal B: best response at root 2.408988764045 vs honest 2.264705882353; max gain over all modes 2.133e-01
+focal A, carrier label outside y unsupported -> native: max gain 0.20000000000000018
+carrier score Gamma(0) = 0 = 0.00000
+carrier score Gamma(1) = 0 = 0.00000
+
+=== variant harmless
+w_R = 9/34 0.2647058823529412  p_A,p_B,upsilon_K = 0.34615384615384615 0.4090909090909091 0.35294117647058826  varrho = 0.5432098765432098
+largest per-date pulse or cross attempt probability pmax = 0.2458 (launch 0.2000)
+honest value at receiver root: (2, 2, 77/34)  expected G + w_R e_B = (Fraction(2, 1), Fraction(2, 1), Fraction(77, 34))
+all honest pending quotes >= G: OK
+W_A at A-window start: (2, 61/26, 2)  expected (Fraction(2, 1), Fraction(61, 26), Fraction(2, 1))
+W_B at B-window start: (53/22, 2, 2)  expected (Fraction(53, 22), Fraction(2, 1), Fraction(2, 1))
+focal K: best response at root 2.000000000000 vs honest 2.000000000000; max gain over all modes 0.000e+00
+focal A: best response at root 2.000000000000 vs honest 2.000000000000; max gain over all modes 4.441e-16
+focal B: best response at root 2.264705882353 vs honest 2.264705882353; max gain over all modes 0.000e+00
+focal A, carrier label outside y unsupported -> native: max gain 4.440892098500626e-16
+carrier score Gamma(0) = 0 = 0.00000
+carrier score Gamma(1) = 0 = 0.00000
+
+=== variant tape
+w_R = 9/34 0.2647058823529412  p_A,p_B,upsilon_K = 0.34615384615384615 0.4090909090909091 0.35294117647058826  varrho = 0.6518518518518519
+largest per-date pulse or cross attempt probability pmax = 0.1635 (launch 0.2000)
+honest value at receiver root: (2, 2, 77/34)  expected G + w_R e_B = (Fraction(2, 1), Fraction(2, 1), Fraction(77, 34))
+all honest pending quotes >= G: OK
+W_A at A-window start: (2, 61/26, 2)  expected (Fraction(2, 1), Fraction(61, 26), Fraction(2, 1))
+W_B at B-window start: (53/22, 2, 2)  expected (Fraction(53, 22), Fraction(2, 1), Fraction(2, 1))
+focal K: best response at root 2.000000000000 vs honest 2.000000000000; max gain over all modes 0.000e+00
+focal A: best response at root 2.090909090909 vs honest 2.000000000000; max gain over all modes 9.091e-02
+focal B: best response at root 2.264705882353 vs honest 2.264705882353; max gain over all modes 0.000e+00
+focal A, carrier label outside y unsupported -> native: max gain 0.09090909090907173
+carrier score Gamma(0) = 1/50 = 0.02000
+carrier score Gamma(1) = -1/50 = -0.02000
+

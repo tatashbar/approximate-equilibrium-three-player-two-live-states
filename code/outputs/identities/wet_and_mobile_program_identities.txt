@@ -1,0 +1,36 @@
+strict cycle: pK = w/L0 OK
+strict cycle: phase 0 coord 0 OK
+strict cycle: phase 0 coord 1 OK
+strict cycle: phase 0 coord 2 OK
+strict cycle: phase 1 coord 0 OK
+strict cycle: phase 1 coord 1 OK
+strict cycle: phase 1 coord 2 OK
+strict cycle: phase 2 coord 0 OK
+strict cycle: phase 2 coord 1 OK
+strict cycle: phase 2 coord 2 OK
+strict cycle: L0 - w formula (Lemma ax:alg (a)) OK
+K-window with restarts: W_K = pK D + (1-pK) W_B OK
+prefix program: B-coordinate Q = pX + (1-p)T OK
+weak cycle: phase 0 coord 0 OK
+weak cycle: phase 0 coord 1 OK
+weak cycle: phase 0 coord 2 OK
+weak cycle: phase 1 coord 0 OK
+weak cycle: phase 1 coord 1 OK
+weak cycle: phase 1 coord 2 OK
+weak cycle: phase 2 coord 0 OK
+weak cycle: phase 2 coord 1 OK
+weak cycle: phase 2 coord 2 OK
+mobile transfer: w_R = k_R upsilon_K OK
+mobile transfer: phase 0 coord 0 OK
+mobile transfer: phase 0 coord 1 OK
+mobile transfer: phase 0 coord 2 OK
+mobile transfer: phase 1 coord 0 OK
+mobile transfer: phase 1 coord 1 OK
+mobile transfer: phase 1 coord 2 OK
+mobile transfer: phase 2 coord 0 OK
+mobile transfer: phase 2 coord 1 OK
+mobile transfer: phase 2 coord 2 OK
+mobile transfer: W-hat = upsilon_K R + (1-upsilon_K) W_B from the reset identity (DR.8) OK
+mobile transfer: upsilon_K = p/[p+(1-p) cbar varrho] OK
+three-cycle recurrence: 1/x1 = (g2*g3 + g3*h1 + h1*h2)/(g1*g2*g3 - h1*h2*h3)
+all identities OK
