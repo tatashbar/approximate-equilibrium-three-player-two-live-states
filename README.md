@@ -120,7 +120,7 @@ first version gave them in outline; one statement of the lemma on thin compariso
 proof; conditions and error terms that the checks found missing; and corrected and added citations. The author
 has read the statements of the results and followed the overall structure of the proofs, but has not checked
 every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable
-5.2, which checked the arguments in separate readings and corrected them where needed. The author is responsible
+5.2, which checked the arguments separately and corrected them where needed. The author is responsible
 for the content and for any errors. The results have not yet been peer reviewed.
 
 ## Licence
